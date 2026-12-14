@@ -125,3 +125,29 @@
 .sourceIcon_error {
     background-color: #aa1111;
 }
+
+/* Keep footer styles local for older TeamCity servers. */
+#VMWareImageDialog .popupSaveButtonsBlock {
+  height: auto;
+  min-height: 32px;
+  white-space: normal;
+}
+
+#VMWareImageDialog .popupSaveButtonsBlock > .dialogActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--ring-unit, 8px);
+  margin-inline-start: auto;
+}
+
+#VMWareImageDialog .popupSaveButtonsBlock > .dialogActions .btn {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+#VMWareImageDialog .popupSaveButtonsBlock > .dialogActions .progressRing {
+  float: none;
+  margin-inline: 0;
+}

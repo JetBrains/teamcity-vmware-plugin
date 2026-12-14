@@ -200,9 +200,11 @@
   <admin:highlightChangedFields containerId="VMWareImageDialog"/>
 
   <div class="popupSaveButtonsBlock">
-        <forms:submit label="Add" type="button" id="vmwareAddImageButton"/>
-        <forms:button title="Cancel" id="vmwareCancelAddImageButton">Cancel</forms:button>
+    <div class="dialogActions">
+      <forms:button title="Cancel" id="vmwareCancelAddImageButton">Cancel</forms:button>
+      <forms:submit label="Add" type="button" id="vmwareAddImageButton"/>
     </div>
+  </div>
 </bs:dialog>
 
 <script type="text/javascript">
